@@ -1,3 +1,11 @@
+<p align="center">
+  <mark><b>Range: Avenford Intelligence (Hard) - Avenford Intelligence</b></mark>
+</p>
+
+<img width="1003" height="758" alt="image" src="https://github.com/user-attachments/assets/7ba04f8e-bcb6-4d35-8cb8-c49bdd890d19" />
+
+
+
 #### Host Files (add to /etc/hosts on your VM)
 ```
 10.0.1.10 DC01.EXT.AVENFORD.HSM ext.avenford.hsm DC01.EXT
