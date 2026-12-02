@@ -136,8 +136,9 @@ then i can login  through ssh
 ![screenshot](screenshots/Pasted%20image%2020261124030919.png)
 
 
-
-==INTERNAL NETWORK== 
+<p align="center">
+  <mark><b>INTERNAL NETWORK</b></mark>
+</p>
 
  we can authenticate with the user m.wallace
 
@@ -164,14 +165,6 @@ after login try to look for whoami /all and we found interesting things
 
 ![screenshot](screenshots/Pasted%20image%2020261124083243.png)
 
-- reg save HKLM\SYSTEM  C:\ProgramData\SYSTEM
-- reg save HKLM\SAM    C:\ProgramData\SAM
-- reg save HKLM\SECURITY C:\ProgramData\SECURITY
-
-
-after getting sam , system and Security let's try to dump them by using secret dump
-
-![screenshot](screenshots/Pasted%20image%2020261124084017.png)
 
 
 *I will try to add user to remote desktop*
@@ -235,6 +228,7 @@ this is field to work with winrm i will try to use the same way with rdp  Sessio
 
 
 ## SQL-PROD01.AVENFORD.HSM 10.0.1.4
+
 
 confirming creds work on 10.0.1.4
 
